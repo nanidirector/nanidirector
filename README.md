@@ -1,8 +1,13 @@
 <h1 align="center">
-  <img src="./profile.png" width="100%" alt="Nikhilesh Ande — Backend &amp; Full-Stack Developer">
+  <img src="./github-profile-banner.png" width="100%" alt="Nikhilesh Ande - Backend and Full-Stack Developer">
 </h1>
 
+[Featured projects](#featured-projects) • [Tech stack](#technical-skills) • [Contact](mailto:manognanikhil@gmail.com)
+## 👋 About me
+
 I'm a final-year B.Tech student in Computer Science building web apps with **Node.js, React and MySQL**. I'm looking for a **backend or full-stack role** as an intern or junior developer.
+
+My projects cover booking APIs, webhook inspection and AI-assisted finance tracking, including retries, concurrency and stale-suggestion handling.
 
 > **What should happen when the same request arrives twice?**  
 > In Mukkam, the guest should get **one booking**. In HookLens, the developer should see **both attempts**.
@@ -28,6 +33,8 @@ I integrated Gemini to categorize income and expenses. When someone edits a desc
 [**Explore PocketFlow ↗**](https://github.com/nanidirector/PocketFlow) · [React form](https://github.com/nanidirector/PocketFlow/blob/main/frontend/src/Expenses.jsx#L144) · [AI validation](https://github.com/nanidirector/PocketFlow/blob/main/backend/src/controllers/aiController.js#L109)
 
 ## Technical skills
+
+![JavaScript, Java, Node.js, Express, React, MySQL, MongoDB and Git](https://skillicons.dev/icons?i=js,java,nodejs,express,react,mysql,mongodb,git)
 
 | Area | Technologies |
 | --- | --- |
