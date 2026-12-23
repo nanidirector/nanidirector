@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=2000&color=0D9488&center=true&vCenter=true&repeat=true&width=700&height=60&lines=AI-enabled+full-stack+software+engineer" alt="AI-enabled full-stack software engineer" />
 </p>
-[Featured projects](#featured-projects) • [Tech stack](#technical-skills) • [Contact](mailto:manognanikhil@gmail.com)
+ • [Contact](mailto:manognanikhil@gmail.com)
 ## 👋 About me
 
 I'm a final-year B.Tech student in Computer Science building web apps with **Node.js, React and MySQL**. I'm looking for a **backend or full-stack role** as an intern or junior developer.
