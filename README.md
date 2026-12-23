@@ -1,7 +1,8 @@
-<h1 align="center">
-  <img src="./github-profile-banner.png" width="100%" alt="Nikhilesh Ande - Backend and Full-Stack Developer">
-</h1>
+<h1 align="center">Nikhilesh Ande</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=2000&color=0D9488&center=true&vCenter=true&repeat=true&width=700&height=60&lines=AI-enabled+full-stack+software+engineer" alt="AI-enabled full-stack software engineer" />
+</p>
 [Featured projects](#featured-projects) • [Tech stack](#technical-skills) • [Contact](mailto:manognanikhil@gmail.com)
 ## 👋 About me
 
